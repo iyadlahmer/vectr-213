@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" fill="none">
+  <defs>
+    <radialGradient id="glow-tn-utility-stealth-hero" cx="50%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#C8FF00" stop-opacity="0.24" />
+      <stop offset="48%" stop-color="#94A3B8" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#0B0E14" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="bg-tn-utility-stealth-hero" x1="0" y1="0" x2="0" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#141A24" />
+      <stop offset="58%" stop-color="#0D1118" />
+      <stop offset="100%" stop-color="#090C11" />
+    </linearGradient>
+    <radialGradient id="floor-tn-utility-stealth-hero" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid-tn-utility-stealth-hero" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Studio Backdrop -->
+  <rect width="800" height="1000" fill="url(#bg-tn-utility-stealth-hero)" />
+  <rect width="800" height="1000" fill="url(#grid-tn-utility-stealth-hero)" />
+  <rect width="800" height="1000" fill="url(#glow-tn-utility-stealth-hero)" />
+
+  <!-- Corner Tactical Reticles -->
+  <g stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1.5">
+    <path d="M36 64V36H64" />
+    <path d="M764 64V36H736" />
+    <path d="M36 936V964H64" />
+    <path d="M764 936V964H736" />
+  </g>
+
+  <!-- Top Telemetry Header -->
+  <g font-family="JetBrains Mono, monospace" font-size="18" fill="#94A3B8" letter-spacing="2">
+    <text x="56" y="62">SKU // V213-TN-04</text>
+    <text x="744" y="62" text-anchor="end" fill="#C8FF00">STUDIO // 01</text>
+  </g>
+  <line x1="56" y1="80" x2="744" y2="80" stroke="#FFFFFF" stroke-opacity="0.08" />
+
+  <!-- Studio Pedestal Shadow -->
+  <ellipse cx="400" cy="740" rx="265" ry="38" fill="url(#floor-tn-utility-stealth-hero)" />
+  <ellipse cx="400" cy="740" rx="190" ry="14" stroke="#C8FF00" stroke-opacity="0.22" stroke-dasharray="6 6" />
+
+  <!-- Main Sculpted Product Subject -->
+  <g transform="translate(0 -15)">
+    <defs>
+      <linearGradient id="upperGrad-475569" x1="160" y1="340" x2="640" y2="620" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#475569" />
+        <stop offset="100%" stop-color="#1E293B" />
+      </linearGradient>
+    </defs>
+
+    <!-- Outsole Tread -->
+    <path d="M126 650 Q210 664 334 656 L388 640 L452 656 Q576 668 676 642 L682 660 Q575 686 446 672 L388 656 L332 672 Q204 680 120 664 Z" fill="#0A0D12" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.5" />
+
+    <!-- Sculpted Tuned Air Midsole -->
+    <path d="M130 604 Q195 612 288 606 Q356 594 405 596 Q518 606 670 594 L678 642 Q575 665 450 654 L388 636 L334 654 Q205 662 124 648 Z" fill="#1B222D" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="2" />
+
+    <!-- Whale-Tail Midfoot Torsion Shank -->
+    <path d="M352 648 Q388 594 426 648 L404 652 Q388 624 372 652 Z" fill="#C8FF00" fill-opacity="0.88" />
+
+    <!-- Visible Tuned Air Heel & Forefoot Capsules -->
+    <rect x="160" y="615" width="84" height="24" rx="12" fill="#080B10" stroke="#C8FF00" stroke-width="2" />
+    <circle cx="182" cy="627" r="7" fill="#C8FF00" fill-opacity="0.85" />
+    <circle cx="203" cy="627" r="7" fill="#C8FF00" fill-opacity="0.65" />
+    <circle cx="224" cy="627" r="7" fill="#C8FF00" fill-opacity="0.85" />
+
+    <rect x="514" y="617" width="96" height="20" rx="10" fill="#080B10" stroke="#C8FF00" stroke-width="2" />
+    <circle cx="538" cy="627" r="6" fill="#C8FF00" fill-opacity="0.8" />
+    <circle cx="562" cy="627" r="6" fill="#C8FF00" fill-opacity="0.6" />
+    <circle cx="586" cy="627" r="6" fill="#C8FF00" fill-opacity="0.8" />
+
+    <!-- Gradient Mesh Upper Body -->
+    <path d="M142 602 L152 462 Q165 415 210 422 L282 454 Q332 468 378 416 L418 374 Q444 358 470 384 L576 492 Q634 522 666 566 L670 594 Q520 606 405 596 Q356 594 288 606 Q196 612 142 602 Z" fill="url(#upperGrad-475569)" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2" />
+
+    <!-- Mudguard Leather / Exoskeleton Wrap -->
+    <path d="M140 602 L146 548 Q245 554 356 566 Q495 582 666 564 L670 596 Q518 608 405 596 Q260 612 140 602 Z" fill="#151B24" fill-opacity="0.82" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1.5" />
+
+    <!-- Signature TN Flame / Wave TPU Rib Cage -->
+    <g stroke="#151B24" stroke-width="6.5" stroke-linecap="round" fill="none" opacity="0.95">
+      <path d="M192 560 Q186 498 208 446" />
+      <path d="M244 566 Q236 494 266 454" />
+      <path d="M298 570 Q294 488 332 446" />
+      <path d="M354 574 Q356 482 396 420" />
+      <path d="M414 578 Q422 486 458 424" />
+      <path d="M476 580 Q488 506 516 456" />
+      <path d="M538 580 Q548 528 570 494" />
+    </g>
+
+    <!-- Secondary Highlight Sheen on TPU Ribs -->
+    <g stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.6" stroke-linecap="round" fill="none">
+      <path d="M244 566 Q236 494 266 454" />
+      <path d="M354 574 Q356 482 396 420" />
+      <path d="M476 580 Q488 506 516 456" />
+    </g>
+
+    
+    <!-- Utility Toggle Speed-Lace Cord & Reflective Loop -->
+    <path d="M418 382 L492 418 L452 442 L528 474" stroke="#C8FF00" stroke-width="3.5" stroke-linecap="round" />
+    <rect x="404" y="366" width="24" height="16" rx="4" fill="#C8FF00" />
+    <path d="M142 484 H120 V518 H144" stroke="#C8FF00" stroke-width="4" fill="none" />
+    
+
+    <!-- Jewel Mid-Quarter Vector Check / Swoosh -->
+    <path d="M342 504 Q372 536 446 494 Q386 548 334 522 Z" fill="#C8FF00" stroke="#090B0E" stroke-width="1.5" />
+
+    <!-- Heel Tn Hex Badge -->
+    <polygon points="164,492 180,483 196,492 196,510 180,519 164,510" fill="#11151C" stroke="#C8FF00" stroke-width="2" />
+    <text x="180" y="506" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="800" font-size="13" fill="#C8FF00">Tn</text>
+  </g>
+
+  <!-- Bottom Telemetry Strip -->
+  <line x1="56" y1="875" x2="744" y2="875" stroke="#FFFFFF" stroke-opacity="0.08" />
+  <g font-family="JetBrains Mono, monospace">
+    <text x="56" y="908" font-size="16" fill="#C8FF00" letter-spacing="2.5">VERIFIED // VERIFIED VAULT</text>
+    <text x="56" y="936" font-size="19" fill="#F3F5F8" font-weight="700" letter-spacing="1">AIR MAX PLUS UTILITY "STEALTH GREY"</text>
+    <text x="744" y="924" font-size="15" fill="#94A3B8" text-anchor="end" letter-spacing="1.5">SPEED-LACE TOGGLE // SUEDE GUARD</text>
+  </g>
+</svg>

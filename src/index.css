@@ -1,0 +1,282 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Syne", "Barlow Condensed", system-ui, sans-serif;
+  --font-condensed: "Barlow Condensed", "Syne", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --bg-void: #090B0E;
+  --bg-surface: #11151C;
+  --bg-panel: #171D27;
+  --border-subtle: rgba(255, 255, 255, 0.09);
+  --text-primary: #F3F5F8;
+  --text-muted: #94A3B8;
+  --accent-volt: #C8FF00;
+  --accent-cyan: #00E5FF;
+  --status-live: #22C55E;
+  --status-limited: #F59E0B;
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-void);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Arabic typography pairing & cursive glyph safety */
+:lang(ar) {
+  --font-display: "Cairo", sans-serif;
+  --font-condensed: "Cairo", sans-serif;
+  --font-sans: "IBM Plex Sans Arabic", sans-serif;
+  letter-spacing: 0 !important;
+  line-height: 1.75;
+}
+
+:lang(ar) h1,
+:lang(ar) h2,
+:lang(ar) h3,
+:lang(ar) h4,
+:lang(ar) p,
+:lang(ar) span,
+:lang(ar) button,
+:lang(ar) a,
+:lang(ar) label {
+  letter-spacing: 0 !important;
+}
+
+:lang(ar) p,
+:lang(ar) li,
+:lang(ar) dd {
+  line-height: 1.75;
+}
+
+/* Monospace tabular telemetry */
+.tabular-telemetry {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Tactical Carbon-Grid & Micro-Grain Overlay */
+.tactical-grid-bg {
+  background-image:
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+.blueprint-grid-bg {
+  background-image:
+    linear-gradient(to bottom, rgba(0, 229, 255, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 229, 255, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 229, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 229, 255, 0.025) 1px, transparent 1px);
+  background-size: 88px 88px, 88px 88px, 22px 22px, 22px 22px;
+}
+
+.vault-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
+}
+
+/* Fluted-Glass Modal & Elevated Panel Surface */
+.fluted-glass {
+  background-color: rgba(17, 21, 28, 0.88);
+  background-image: repeating-linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.018) 0px,
+    rgba(255, 255, 255, 0.018) 1px,
+    transparent 1px,
+    transparent 10px
+  );
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+/* Ripstop Texture for Tactical Pocket Flap */
+.ripstop-flap {
+  background-color: rgba(15, 19, 26, 0.96);
+  background-image:
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 8px 8px;
+}
+
+/* Seamless Infinite Marquee (Pure CSS @keyframes + RTL reversal + Mask Fade) */
+@keyframes vectr-marquee-ltr {
+  0% {
+    transform: translate3d(0%, 0, 0);
+  }
+  100% {
+    transform: translate3d(-100%, 0, 0);
+  }
+}
+
+@keyframes vectr-marquee-rtl {
+  0% {
+    transform: translate3d(0%, 0, 0);
+  }
+  100% {
+    transform: translate3d(100%, 0, 0);
+  }
+}
+
+.marquee-mask {
+  mask-image: linear-gradient(90deg, transparent 0%, #000 7%, #000 93%, transparent 100%);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 7%, #000 93%, transparent 100%);
+}
+
+.marquee-track {
+  animation: vectr-marquee-ltr 32s linear infinite;
+  will-change: transform;
+}
+
+[dir="rtl"] .marquee-track {
+  animation-name: vectr-marquee-rtl;
+}
+
+.marquee-viewport:hover .marquee-track,
+.marquee-viewport:focus-within .marquee-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track {
+    animation: none !important;
+  }
+}
+
+/* 3D Product Flip Utilities */
+.flip-scene {
+  perspective: 1200px;
+}
+
+.flip-inner {
+  transform-style: preserve-3d;
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.flip-inner[data-flipped="true"] {
+  transform: rotateY(180deg);
+}
+
+[dir="rtl"] .flip-inner[data-flipped="true"] {
+  transform: rotateY(-180deg);
+}
+
+.flip-face {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.flip-back {
+  transform: rotateY(180deg);
+}
+
+[dir="rtl"] .flip-back {
+  transform: rotateY(-180deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flip-inner {
+    transition: none;
+    transform-style: flat;
+  }
+  .flip-inner[data-flipped="true"] {
+    transform: none;
+  }
+  .flip-inner[data-flipped="true"] .flip-front {
+    opacity: 0;
+    pointer-events: none;
+    visibility: hidden;
+  }
+  .flip-inner[data-flipped="false"] .flip-back {
+    opacity: 0;
+    pointer-events: none;
+    visibility: hidden;
+  }
+  .flip-back {
+    transform: none !important;
+  }
+}
+
+/* Tear-Away Bundle Stub Micro-Animation */
+@keyframes stub-tear {
+  0% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  45% {
+    transform: translate3d(0, 8px, 0) rotate(3.5deg);
+  }
+  100% {
+    transform: translate3d(0, 3px, 0) rotate(1.5deg);
+  }
+}
+
+.stub-tearing {
+  animation: stub-tear 0.48s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stub-tearing {
+    animation: none;
+  }
+}
+
+/* Custom Range Slider for Exploded Blueprint Scrubbing */
+.vectr-range {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.vectr-range::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, rgba(0, 229, 255, 0.35), rgba(200, 255, 0, 0.85));
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.vectr-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  margin-block-start: -7px;
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+  background: #C8FF00;
+  border: 2px solid #090B0E;
+  box-shadow: 0 0 12px rgba(200, 255, 0, 0.55);
+}
+
+.vectr-range::-moz-range-track {
+  height: 6px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, rgba(0, 229, 255, 0.35), rgba(200, 255, 0, 0.85));
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.vectr-range::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+  background: #C8FF00;
+  border: 2px solid #090B0E;
+  box-shadow: 0 0 12px rgba(200, 255, 0, 0.55);
+}
+
+/* Global Accessible Focus Ring */
+:focus-visible {
+  outline: 2px solid var(--accent-volt);
+  outline-offset: 2px;
+}

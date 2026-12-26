@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" fill="none">
+  <defs>
+    <radialGradient id="glow-tech-fleece-set-grey-detail" cx="50%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#94A3B8" stop-opacity="0.24" />
+      <stop offset="48%" stop-color="#C8FF00" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#0B0E14" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="bg-tech-fleece-set-grey-detail" x1="0" y1="0" x2="0" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#141A24" />
+      <stop offset="58%" stop-color="#0D1118" />
+      <stop offset="100%" stop-color="#090C11" />
+    </linearGradient>
+    <radialGradient id="floor-tech-fleece-set-grey-detail" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid-tech-fleece-set-grey-detail" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Studio Backdrop -->
+  <rect width="800" height="1000" fill="url(#bg-tech-fleece-set-grey-detail)" />
+  <rect width="800" height="1000" fill="url(#grid-tech-fleece-set-grey-detail)" />
+  <rect width="800" height="1000" fill="url(#glow-tech-fleece-set-grey-detail)" />
+
+  <!-- Corner Tactical Reticles -->
+  <g stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1.5">
+    <path d="M36 64V36H64" />
+    <path d="M764 64V36H736" />
+    <path d="M36 936V964H64" />
+    <path d="M764 936V964H736" />
+  </g>
+
+  <!-- Top Telemetry Header -->
+  <g font-family="JetBrains Mono, monospace" font-size="18" fill="#94A3B8" letter-spacing="2">
+    <text x="56" y="62">SKU // V213-TF-05</text>
+    <text x="744" y="62" text-anchor="end" fill="#94A3B8">MACRO SPEC // 02</text>
+  </g>
+  <line x1="56" y1="80" x2="744" y2="80" stroke="#FFFFFF" stroke-opacity="0.08" />
+
+  <!-- Studio Pedestal Shadow -->
+  <ellipse cx="400" cy="740" rx="265" ry="38" fill="url(#floor-tech-fleece-set-grey-detail)" />
+  <ellipse cx="400" cy="740" rx="190" ry="14" stroke="#94A3B8" stroke-opacity="0.22" stroke-dasharray="6 6" />
+
+  <!-- Main Sculpted Product Subject -->
+  <g transform="translate(400 440) scale(1.38) translate(-400 -360)">
+    <!-- Windrunner Hoodie Jacket -->
+    <g transform="translate(-75 -20) scale(0.92)">
+      <!-- 3-Panel Scuba Hood -->
+      <path d="M332 230 Q340 156 400 156 Q460 156 468 230 L442 248 Q400 232 358 248 Z" fill="#475569" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2" />
+      <path d="M372 194 Q400 178 428 194 L422 236 Q400 226 378 236 Z" fill="#080A0E" />
+
+      <!-- Torso & Raglan Sleeves -->
+      <path d="M332 230 L246 266 L192 468 L242 484 L286 346 L292 526 L508 526 L514 346 L558 484 L608 468 L554 266 L468 230 Z" fill="#64748B" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2" />
+
+      <!-- Iconic 26-Degree Windrunner Chevron Seam & Colorblock -->
+      <path d="M274 334 L400 398 L526 334 L508 526 L292 526 Z" fill="#475569" fill-opacity="0.55" />
+      <path d="M268 332 L400 400 L532 332" stroke="#090B0E" stroke-width="7" stroke-linecap="round" fill="none" />
+      <path d="M268 332 L400 400 L532 332" stroke="#C8FF00" stroke-width="1.8" stroke-linecap="round" fill="none" stroke-opacity="0.85" />
+
+      <!-- Center Two-Way Matte Taped Zipper -->
+      <line x1="400" y1="234" x2="400" y2="526" stroke="#090B0E" stroke-width="5" />
+      <rect x="396" y="274" width="8" height="18" rx="2" fill="#C8FF00" />
+
+      <!-- Signature Bonded Sleeve Zip Pocket (Left Arm) -->
+      <rect x="224" y="318" width="22" height="74" rx="4" transform="rotate(15 235 355)" fill="#090B0E" stroke="#C8FF00" stroke-opacity="0.7" stroke-width="1.5" />
+      <line x1="237" y1="326" x2="223" y2="380" stroke="#F3F5F8" stroke-opacity="0.5" stroke-width="1.5" />
+
+      <!-- Taped Side Zip Pockets -->
+      <line x1="322" y1="428" x2="338" y2="492" stroke="#090B0E" stroke-width="5" stroke-linecap="round" />
+      <line x1="478" y1="428" x2="462" y2="492" stroke="#090B0E" stroke-width="5" stroke-linecap="round" />
+    </g>
+
+    
+    <!-- Paired Tapered Tech Fleece Joggers -->
+    <g transform="translate(150 320) scale(0.88)">
+      <path d="M312 180 H488 L504 340 L476 510 H434 L412 310 L400 282 L388 310 L366 510 H324 L296 340 Z" fill="#64748B" stroke="#FFFFFF" stroke-opacity="0.24" stroke-width="2.2" />
+      <!-- Waistband & Drawcord -->
+      <rect x="312" y="176" width="176" height="26" rx="4" fill="#0B0E14" stroke="#FFFFFF" stroke-opacity="0.2" />
+      <path d="M392 192 L382 232 M408 192 L418 230" stroke="#C8FF00" stroke-width="3" stroke-linecap="round" />
+      <!-- Signature Elongated Bonded Thigh Zip Surround -->
+      <rect x="466" y="238" width="18" height="106" rx="5" fill="#090B0E" stroke="#C8FF00" stroke-opacity="0.8" stroke-width="1.5" />
+      <!-- Articulated Knee Seams & Ribbed Cuffs -->
+      <path d="M306 364 H376 M424 364 H494" stroke="#090B0E" stroke-width="3.5" />
+      <rect x="324" y="486" width="42" height="26" rx="3" fill="#0B0E14" />
+      <rect x="434" y="486" width="42" height="26" rx="3" fill="#0B0E14" />
+    </g>
+    
+  </g>
+
+  <!-- Bottom Telemetry Strip -->
+  <line x1="56" y1="875" x2="744" y2="875" stroke="#FFFFFF" stroke-opacity="0.08" />
+  <g font-family="JetBrains Mono, monospace">
+    <text x="56" y="908" font-size="16" fill="#94A3B8" letter-spacing="2.5">BESTSELLER // VERIFIED VAULT</text>
+    <text x="56" y="936" font-size="19" fill="#F3F5F8" font-weight="700" letter-spacing="1">TECH FLEECE FULL SET "HEATHER GREY"</text>
+    <text x="744" y="924" font-size="15" fill="#94A3B8" text-anchor="end" letter-spacing="1.5">SPACER FLEECE // FULL SET</text>
+  </g>
+</svg>

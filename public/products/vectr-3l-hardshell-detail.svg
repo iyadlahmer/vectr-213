@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" fill="none">
+  <defs>
+    <radialGradient id="glow-vectr-3l-hardshell-detail" cx="50%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#C8FF00" stop-opacity="0.24" />
+      <stop offset="48%" stop-color="#00E5FF" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#0B0E14" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="bg-vectr-3l-hardshell-detail" x1="0" y1="0" x2="0" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#141A24" />
+      <stop offset="58%" stop-color="#0D1118" />
+      <stop offset="100%" stop-color="#090C11" />
+    </linearGradient>
+    <radialGradient id="floor-vectr-3l-hardshell-detail" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid-vectr-3l-hardshell-detail" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Studio Backdrop -->
+  <rect width="800" height="1000" fill="url(#bg-vectr-3l-hardshell-detail)" />
+  <rect width="800" height="1000" fill="url(#grid-vectr-3l-hardshell-detail)" />
+  <rect width="800" height="1000" fill="url(#glow-vectr-3l-hardshell-detail)" />
+
+  <!-- Corner Tactical Reticles -->
+  <g stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1.5">
+    <path d="M36 64V36H64" />
+    <path d="M764 64V36H736" />
+    <path d="M36 936V964H64" />
+    <path d="M764 936V964H736" />
+  </g>
+
+  <!-- Top Telemetry Header -->
+  <g font-family="JetBrains Mono, monospace" font-size="18" fill="#94A3B8" letter-spacing="2">
+    <text x="56" y="62">SKU // V213-TW-08</text>
+    <text x="744" y="62" text-anchor="end" fill="#C8FF00">MACRO SPEC // 02</text>
+  </g>
+  <line x1="56" y1="80" x2="744" y2="80" stroke="#FFFFFF" stroke-opacity="0.08" />
+
+  <!-- Studio Pedestal Shadow -->
+  <ellipse cx="400" cy="740" rx="265" ry="38" fill="url(#floor-vectr-3l-hardshell-detail)" />
+  <ellipse cx="400" cy="740" rx="190" ry="14" stroke="#C8FF00" stroke-opacity="0.22" stroke-dasharray="6 6" />
+
+  <!-- Main Sculpted Product Subject -->
+  <g transform="translate(400 470) scale(1.34) translate(-400 -420)">
+    <!-- High-Collar Storm Hood -->
+    <path d="M324 218 Q332 132 400 132 Q468 132 476 218 L458 256 H342 Z" fill="#151B25" stroke="#00E5FF" stroke-opacity="0.55" stroke-width="2" />
+    <rect x="348" y="206" width="104" height="36" rx="6" fill="#0C1017" stroke="#FFFFFF" stroke-opacity="0.22" />
+
+    <!-- 3L Hardshell Asymmetric Shell Body -->
+    <path d="M324 224 L222 268 L168 518 L226 534 L274 362 L278 638 L522 638 L526 362 L574 534 L632 518 L578 268 L476 224 Z" fill="#11161F" stroke="#FFFFFF" stroke-opacity="0.26" stroke-width="2.2" />
+
+    <!-- Internal Sling Strap Preview (Dashed Telemetry Callout) -->
+    <path d="M312 268 L486 566" stroke="#C8FF00" stroke-width="8" stroke-dasharray="12 8" stroke-opacity="0.45" />
+
+    <!-- Main & Asymmetric Aquaguard Waterproof Zippers -->
+    <line x1="400" y1="242" x2="400" y2="638" stroke="#07090C" stroke-width="7" />
+    <line x1="428" y1="246" x2="454" y2="456" stroke="#00E5FF" stroke-width="3" stroke-opacity="0.85" />
+    <rect x="424" y="270" width="9" height="22" rx="2" fill="#C8FF00" />
+
+    <!-- Chest Storm Cargo Pockets -->
+    <polygon points="296,336 376,336 376,448 296,434" fill="#171E2A" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1.8" />
+    <polygon points="424,474 504,462 504,586 424,586" fill="#171E2A" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1.8" />
+
+    <!-- Die-Cut Velcro Storm Cuffs -->
+    <rect x="168" y="498" width="60" height="24" rx="4" transform="rotate(15 198 510)" fill="#090B0E" stroke="#C8FF00" stroke-width="1.8" />
+    <rect x="572" y="498" width="60" height="24" rx="4" transform="rotate(-15 602 510)" fill="#090B0E" stroke="#C8FF00" stroke-width="1.8" />
+  </g>
+
+  <!-- Bottom Telemetry Strip -->
+  <line x1="56" y1="875" x2="744" y2="875" stroke="#FFFFFF" stroke-opacity="0.08" />
+  <g font-family="JetBrains Mono, monospace">
+    <text x="56" y="908" font-size="16" fill="#C8FF00" letter-spacing="2.5">WATERPROOF // VERIFIED VAULT</text>
+    <text x="56" y="936" font-size="19" fill="#F3F5F8" font-weight="700" letter-spacing="1">VECTR 3L STORMPROOF HARDSHELL</text>
+    <text x="744" y="924" font-size="15" fill="#94A3B8" text-anchor="end" letter-spacing="1.5">20K MEMBRANE // INTERNAL SLING</text>
+  </g>
+</svg>

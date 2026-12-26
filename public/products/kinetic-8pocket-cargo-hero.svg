@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" fill="none">
+  <defs>
+    <radialGradient id="glow-kinetic-8pocket-cargo-hero" cx="50%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#C8FF00" stop-opacity="0.24" />
+      <stop offset="48%" stop-color="#00E5FF" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#0B0E14" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="bg-kinetic-8pocket-cargo-hero" x1="0" y1="0" x2="0" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#141A24" />
+      <stop offset="58%" stop-color="#0D1118" />
+      <stop offset="100%" stop-color="#090C11" />
+    </linearGradient>
+    <radialGradient id="floor-kinetic-8pocket-cargo-hero" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid-kinetic-8pocket-cargo-hero" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Studio Backdrop -->
+  <rect width="800" height="1000" fill="url(#bg-kinetic-8pocket-cargo-hero)" />
+  <rect width="800" height="1000" fill="url(#grid-kinetic-8pocket-cargo-hero)" />
+  <rect width="800" height="1000" fill="url(#glow-kinetic-8pocket-cargo-hero)" />
+
+  <!-- Corner Tactical Reticles -->
+  <g stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1.5">
+    <path d="M36 64V36H64" />
+    <path d="M764 64V36H736" />
+    <path d="M36 936V964H64" />
+    <path d="M764 936V964H736" />
+  </g>
+
+  <!-- Top Telemetry Header -->
+  <g font-family="JetBrains Mono, monospace" font-size="18" fill="#94A3B8" letter-spacing="2">
+    <text x="56" y="62">SKU // V213-TW-09</text>
+    <text x="744" y="62" text-anchor="end" fill="#C8FF00">STUDIO // 01</text>
+  </g>
+  <line x1="56" y1="80" x2="744" y2="80" stroke="#FFFFFF" stroke-opacity="0.08" />
+
+  <!-- Studio Pedestal Shadow -->
+  <ellipse cx="400" cy="740" rx="265" ry="38" fill="url(#floor-kinetic-8pocket-cargo-hero)" />
+  <ellipse cx="400" cy="740" rx="190" ry="14" stroke="#C8FF00" stroke-opacity="0.22" stroke-dasharray="6 6" />
+
+  <!-- Main Sculpted Product Subject -->
+  <g transform="translate(0 10)">
+    <!-- Articulated Tapered Cargo Silhouette -->
+    <path d="M292 184 H508 L532 410 L494 694 H432 L408 386 L400 352 L392 386 L368 694 H306 L268 410 Z" fill="#141923" stroke="#FFFFFF" stroke-opacity="0.26" stroke-width="2.2" />
+
+    <!-- Integrated Webbing Belt & Fidlock Magnetic Buckle -->
+    <rect x="292" y="180" width="216" height="34" rx="4" fill="#0B0E14" stroke="#FFFFFF" stroke-opacity="0.22" />
+    <rect x="378" y="185" width="44" height="24" rx="4" fill="#1D2532" stroke="#C8FF00" stroke-width="2" />
+    <path d="M408 209 L422 292" stroke="#090B0E" stroke-width="14" stroke-linecap="round" />
+    <path d="M408 209 L422 292" stroke="#C8FF00" stroke-width="2" stroke-dasharray="5 5" />
+
+    <!-- 3D Angled Bellow Thigh Cargo Pockets (Left & Right) -->
+    <polygon points="256,336 346,354 338,482 248,464" fill="#1A212E" stroke="#00E5FF" stroke-opacity="0.55" stroke-width="2" />
+    <polygon points="256,336 346,354 344,386 252,368" fill="#0E1219" stroke="#FFFFFF" stroke-opacity="0.24" />
+    <rect x="288" y="366" width="16" height="26" rx="2" fill="#C8FF00" />
+
+    <polygon points="544,336 454,354 462,482 552,464" fill="#1A212E" stroke="#00E5FF" stroke-opacity="0.55" stroke-width="2" />
+    <polygon points="544,336 454,354 456,386 548,368" fill="#0E1219" stroke="#FFFFFF" stroke-opacity="0.24" />
+    <rect x="496" y="366" width="16" height="26" rx="2" fill="#C8FF00" />
+
+    <!-- Lower Shin Utility Zip Pockets & Knee Articulation Darts -->
+    <path d="M286 518 H366 M434 518 H514" stroke="#090B0E" stroke-width="4" />
+    <rect x="284" y="544" width="56" height="84" rx="4" fill="#181F2B" stroke="#FFFFFF" stroke-opacity="0.16" />
+    <rect x="460" y="544" width="56" height="84" rx="4" fill="#181F2B" stroke="#FFFFFF" stroke-opacity="0.16" />
+
+    <!-- Ankle Cinch Toggles -->
+    <circle cx="302" cy="684" r="8" fill="#C8FF00" />
+    <circle cx="498" cy="684" r="8" fill="#C8FF00" />
+  </g>
+
+  <!-- Bottom Telemetry Strip -->
+  <line x1="56" y1="875" x2="744" y2="875" stroke="#FFFFFF" stroke-opacity="0.08" />
+  <g font-family="JetBrains Mono, monospace">
+    <text x="56" y="908" font-size="16" fill="#C8FF00" letter-spacing="2.5">UTILITY // VERIFIED VAULT</text>
+    <text x="56" y="936" font-size="19" fill="#F3F5F8" font-weight="700" letter-spacing="1">KINETIC 8-POCKET ARTICULATED CARGO</text>
+    <text x="744" y="924" font-size="15" fill="#94A3B8" text-anchor="end" letter-spacing="1.5">280 GSM DWR TWILL // FIDLOCK</text>
+  </g>
+</svg>
