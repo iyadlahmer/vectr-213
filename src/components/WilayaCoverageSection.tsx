@@ -14,17 +14,17 @@ export function WilayaCoverageSection() {
   return (
     <section
       id="wilayas"
-      className="relative border-b border-white/[0.09] bg-[#11151C] py-16 sm:py-20"
+      className="relative w-full max-w-full overflow-x-clip border-b border-white/[0.09] bg-[#11151C] py-14 sm:py-20"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-center">
           {/* Copy & Trust Guarantees */}
-          <div className="lg:col-span-6 text-start">
+          <div className="min-w-0 max-w-full lg:col-span-6 text-start">
             <p className="font-mono text-xs font-bold tracking-widest text-[#00E5FF] uppercase">
               {t.wilayaSection.eyebrow}
             </p>
             <h2
-              className={`mt-2 font-display text-3xl font-extrabold uppercase text-[#F3F5F8] sm:text-4xl ${
+              className={`mt-2 max-w-full break-words font-display text-[clamp(1.4rem,5.6vw,2.35rem)] font-extrabold uppercase text-[#F3F5F8] ${
                 locale === 'ar' ? 'tracking-normal' : 'tracking-[-0.03em]'
               }`}
             >
@@ -62,7 +62,7 @@ export function WilayaCoverageSection() {
           </div>
 
           {/* Live 58-Wilaya COD Tariff Simulator */}
-          <div className="lg:col-span-6">
+          <div className="min-w-0 max-w-full lg:col-span-6">
             <div className="rounded-2xl border border-white/[0.12] bg-[#090B0E] p-5 sm:p-7 shadow-2xl text-start">
               <div className="flex flex-wrap items-center justify-between gap-3">
                 <label className="font-mono text-xs font-bold text-[#C8FF00] uppercase">
@@ -95,7 +95,7 @@ export function WilayaCoverageSection() {
                     <Select.Content
                       position="popper"
                       sideOffset={6}
-                      className="z-50 max-h-72 w-[var(--radix-select-trigger-width)] overflow-y-auto rounded-xl border border-white/[0.15] fluted-glass p-1.5 shadow-2xl"
+                      className="z-[80] max-h-72 w-[var(--radix-select-trigger-width)] overflow-y-auto rounded-xl border border-white/[0.15] fluted-glass p-1.5 shadow-2xl"
                     >
                       <Select.Viewport>
                         {WILAYAS_58.map((w) => (

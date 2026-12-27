@@ -222,7 +222,7 @@ export function ExplodedViewSection() {
               <span>{t.exploded.eyebrow}</span>
             </p>
             <h2
-              className={`mt-2 font-display text-3xl font-extrabold uppercase text-[#F3F5F8] sm:text-4xl ${
+              className={`mt-2 max-w-full break-words font-display text-[clamp(1.45rem,5.8vw,2.35rem)] font-extrabold uppercase text-[#F3F5F8] ${
                 locale === 'ar' ? 'tracking-normal' : 'tracking-[-0.03em]'
               }`}
             >

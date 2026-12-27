@@ -1,4 +1,3 @@
-import { Suspense, lazy } from 'react';
 import { LocaleProvider } from './context/LocaleContext';
 import { CartProvider } from './context/CartContext';
 import { Header } from './components/Header';
@@ -9,26 +8,19 @@ import { VaultCatalog } from './components/VaultCatalog';
 import { ExplodedViewSection } from './components/ExplodedViewSection';
 import { BundleTicketsSection } from './components/BundleTicketsSection';
 import { WilayaCoverageSection } from './components/WilayaCoverageSection';
+import { CartDrawer } from './components/CartDrawer';
+import { CheckoutModal } from './components/CheckoutModal';
+import { QuickViewModal } from './components/QuickViewModal';
 import { FloatingWhatsAppFab } from './components/FloatingWhatsAppFab';
 import { Footer } from './components/Footer';
-
-const CartDrawer = lazy(() =>
-  import('./components/CartDrawer').then((m) => ({ default: m.CartDrawer }))
-);
-const CheckoutModal = lazy(() =>
-  import('./components/CheckoutModal').then((m) => ({ default: m.CheckoutModal }))
-);
-const QuickViewModal = lazy(() =>
-  import('./components/QuickViewModal').then((m) => ({ default: m.QuickViewModal }))
-);
 
 export function App() {
   return (
     <LocaleProvider>
       <CartProvider>
-        <div className="relative min-h-screen bg-[#090B0E] text-[#F3F5F8] vault-grain">
+        <div className="relative min-h-screen w-full max-w-full bg-[#090B0E] text-[#F3F5F8] vault-grain">
           <Header />
-          <main>
+          <main className="w-full max-w-full overflow-x-clip">
             <HeroSection />
             <KpiTelemetryStrip />
             <InfiniteMarquee />
@@ -39,12 +31,9 @@ export function App() {
           </main>
           <Footer />
 
-          <Suspense fallback={null}>
-            <CartDrawer />
-            <CheckoutModal />
-            <QuickViewModal />
-          </Suspense>
-
+          <CartDrawer />
+          <CheckoutModal />
+          <QuickViewModal />
           <FloatingWhatsAppFab />
         </div>
       </CartProvider>

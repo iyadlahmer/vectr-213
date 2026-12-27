@@ -38,7 +38,7 @@ export function VaultCatalog() {
   return (
     <section
       id="vault"
-      className="relative border-b border-white/[0.09] bg-[#090B0E] py-16 sm:py-24"
+      className="relative w-full max-w-full overflow-x-clip border-b border-white/[0.09] bg-[#090B0E] py-14 sm:py-24"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col justify-between gap-4 md:flex-row md:items-end">
@@ -47,7 +47,7 @@ export function VaultCatalog() {
               {t.vault.eyebrow}
             </p>
             <h2
-              className={`mt-2 font-display text-3xl font-extrabold uppercase text-[#F3F5F8] sm:text-4xl ${
+              className={`mt-2 max-w-full break-words font-display text-[clamp(1.45rem,5.8vw,2.35rem)] font-extrabold uppercase text-[#F3F5F8] ${
                 locale === 'ar' ? 'tracking-normal' : 'tracking-[-0.03em]'
               }`}
             >
@@ -92,7 +92,7 @@ export function VaultCatalog() {
               ))}
             </Tabs.List>
 
-            <div className="flex items-center gap-2.5 self-start lg:self-auto">
+            <div className="flex w-full sm:w-auto items-center gap-2.5 self-start lg:self-auto">
               <span className="font-mono text-xs text-[#94A3B8]">{t.vault.sortLabel}:</span>
               <Select.Root
                 dir={dir}
@@ -101,7 +101,7 @@ export function VaultCatalog() {
               >
                 <Select.Trigger
                   aria-label={t.vault.sortLabel}
-                  className="inline-flex h-10 min-w-[205px] items-center justify-between gap-2 rounded-xl border border-white/[0.12] bg-[#11151C] px-3.5 text-xs font-bold text-[#F3F5F8] hover:border-[#C8FF00]/60 cursor-pointer"
+                  className="inline-flex h-10 min-w-0 flex-1 sm:flex-initial sm:min-w-[205px] items-center justify-between gap-2 rounded-xl border border-white/[0.12] bg-[#11151C] px-3.5 text-xs font-bold text-[#F3F5F8] hover:border-[#C8FF00]/60 cursor-pointer"
                 >
                   <span className="inline-flex items-center gap-2">
                     <ArrowUpDown className="h-3.5 w-3.5 text-[#00E5FF]" aria-hidden="true" />
@@ -116,7 +116,7 @@ export function VaultCatalog() {
                   <Select.Content
                     position="popper"
                     sideOffset={6}
-                    className="z-50 min-w-[215px] overflow-hidden rounded-xl border border-white/[0.14] fluted-glass p-1.5 shadow-2xl"
+                    className="z-[80] min-w-[205px] overflow-hidden rounded-xl border border-white/[0.14] fluted-glass p-1.5 shadow-2xl"
                   >
                     <Select.Viewport>
                       {(

@@ -16,7 +16,7 @@ export function InfiniteMarquee() {
 
   return (
     <div className="marquee-viewport border-b border-white/[0.09] bg-[#090B0E] py-3.5">
-      <div className="marquee-mask mx-auto flex max-w-[100vw] overflow-hidden select-none">
+      <div className="marquee-mask mx-auto flex w-full max-w-full overflow-hidden select-none">
         {/* Track 1: Accessible Semantic List */}
         <div className="marquee-track flex shrink-0 items-center whitespace-nowrap">
           {renderTrackItems('primary')}

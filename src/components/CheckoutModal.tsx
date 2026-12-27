@@ -222,8 +222,8 @@ export function CheckoutModal() {
   return (
     <Dialog.Root open={isCheckoutOpen} onOpenChange={handleModalOpenChange}>
       <Dialog.Portal>
-        <Dialog.Overlay className="fixed inset-0 z-50 bg-black/82 backdrop-blur-xs" />
-        <Dialog.Content className="fixed inset-x-4 top-1/2 z-50 mx-auto max-h-[92vh] max-w-3xl -translate-y-1/2 overflow-y-auto rounded-2xl border border-white/[0.14] fluted-glass p-5 sm:p-7 shadow-2xl">
+        <Dialog.Overlay className="fixed inset-0 z-[60] bg-black/82 backdrop-blur-xs" />
+        <Dialog.Content className="fixed inset-x-3 sm:inset-x-4 top-1/2 z-[65] mx-auto max-h-[92vh] max-w-3xl -translate-y-1/2 overflow-y-auto rounded-2xl border border-white/[0.14] fluted-glass p-5 sm:p-7 shadow-2xl">
           {receipt ? (
             <div className="text-start">
               <div className="flex items-start justify-between gap-4 border-b border-white/[0.1] pb-4">
@@ -500,7 +500,7 @@ export function CheckoutModal() {
                           <Select.Content
                             position="popper"
                             sideOffset={6}
-                            className="z-50 max-h-68 w-[var(--radix-select-trigger-width)] overflow-y-auto rounded-xl border border-white/[0.15] fluted-glass p-1.5 shadow-2xl"
+                            className="z-[80] max-h-68 w-[var(--radix-select-trigger-width)] overflow-y-auto rounded-xl border border-white/[0.15] fluted-glass p-1.5 shadow-2xl"
                           >
                             <Select.Viewport>
                               {WILAYAS_58.map((w) => (

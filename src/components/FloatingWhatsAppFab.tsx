@@ -44,7 +44,7 @@ export function FloatingWhatsAppFab() {
       aria-label={t.whatsappFab.ariaLabel}
       aria-hidden={!isVisible}
       tabIndex={isVisible ? 0 : -1}
-      className={`fixed bottom-6 end-6 z-40 inline-flex min-h-13 min-w-13 items-center justify-center gap-2.5 rounded-full border border-[#22C55E]/60 bg-[#11151C]/95 px-4 py-3 text-[#22C55E] shadow-[0_10px_30px_rgba(0,0,0,0.65)] backdrop-blur-md transition-all duration-300 hover:bg-[#22C55E] hover:text-[#090B0E] ${
+      className={`fixed bottom-4 end-4 sm:bottom-6 sm:end-6 z-40 max-w-[calc(100%-2rem)] inline-flex min-h-13 min-w-13 items-center justify-center gap-2.5 rounded-full border border-[#22C55E]/60 bg-[#11151C]/95 px-4 py-3 text-[#22C55E] shadow-[0_10px_30px_rgba(0,0,0,0.65)] backdrop-blur-md transition-all duration-300 hover:bg-[#22C55E] hover:text-[#090B0E] ${
         isVisible
           ? 'translate-y-0 opacity-100 pointer-events-auto'
           : 'translate-y-4 opacity-0 pointer-events-none'

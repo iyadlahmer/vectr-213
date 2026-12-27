@@ -52,7 +52,7 @@ export function ProductCard({ product }: ProductCardProps) {
         type="button"
         onClick={() => setQuickViewProduct(product)}
         aria-label={`${product.nameLocalized[locale]} — ${t.vault.card.quickView}`}
-        className={`absolute -top-2.5 -end-2 z-20 inline-flex items-center gap-1.5 rounded-md border px-2.5 py-1 font-mono text-[11px] font-extrabold uppercase tracking-wider shadow-xl transition-transform -rotate-3 rtl:rotate-3 hover:scale-105 cursor-pointer ${
+        className={`absolute -top-2.5 end-2 sm:-end-2 z-20 max-w-[calc(100%-1rem)] truncate inline-flex items-center gap-1.5 rounded-md border px-2.5 py-1 font-mono text-[11px] font-extrabold uppercase tracking-wider shadow-xl transition-transform -rotate-3 rtl:rotate-3 hover:scale-105 cursor-pointer ${
           isVoltSticker
             ? 'border-[#090B0E] bg-[#C8FF00] text-[#090B0E]'
             : 'border-[#00E5FF]/60 bg-[#090B0E] text-[#00E5FF]'

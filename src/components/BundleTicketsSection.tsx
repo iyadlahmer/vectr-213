@@ -75,7 +75,7 @@ function BundleTicketCard({ bundle }: { bundle: ResolvedFitBundle }) {
             </span>
           </div>
 
-          <h3 className="mt-3 font-display text-xl font-extrabold uppercase text-[#F3F5F8]">
+          <h3 className="mt-3 max-w-full break-words font-display text-lg sm:text-xl font-extrabold uppercase text-[#F3F5F8]">
             {bundle.title[locale]}
           </h3>
           <p className="mt-1 text-xs text-[#94A3B8]">{bundle.subtitle[locale]}</p>
@@ -245,7 +245,7 @@ export function BundleTicketsSection() {
   return (
     <section
       id="fit-bundles"
-      className="relative border-b border-white/[0.09] bg-[#090B0E] py-16 sm:py-24"
+      className="relative w-full max-w-full overflow-x-clip border-b border-white/[0.09] bg-[#090B0E] py-14 sm:py-24"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="text-start max-w-2xl">
@@ -253,7 +253,7 @@ export function BundleTicketsSection() {
             {t.bundles.eyebrow}
           </p>
           <h2
-            className={`mt-2 font-display text-3xl font-extrabold uppercase text-[#F3F5F8] sm:text-4xl ${
+            className={`mt-2 max-w-full break-words font-display text-[clamp(1.45rem,5.8vw,2.35rem)] font-extrabold uppercase text-[#F3F5F8] ${
               locale === 'ar' ? 'tracking-normal' : 'tracking-[-0.03em]'
             }`}
           >

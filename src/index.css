@@ -21,11 +21,34 @@
   color-scheme: dark;
 }
 
-html {
-  scroll-behavior: smooth;
+html,
+body {
+  max-width: 100%;
+  overflow-x: clip;
   background-color: var(--bg-void);
   color: var(--text-primary);
   font-family: var(--font-sans);
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+#root {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+button,
+a,
+input,
+select,
+[role="tab"],
+[role="menuitem"],
+[role="option"],
+[role="radio"] {
+  touch-action: manipulation;
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -1,6 +1,6 @@
-export function VectrLogo({ className = 'h-8 w-auto' }: { className?: string }) {
+export function VectrLogo({ className = 'h-6.5 sm:h-8 w-auto shrink-0' }: { className?: string }) {
   return (
-    <span className="inline-flex items-center gap-2.5 select-none" dir="ltr">
+    <span className="inline-flex items-center gap-1.5 sm:gap-2.5 select-none whitespace-nowrap" dir="ltr">
       <svg
         viewBox="0 0 48 48"
         fill="none"
@@ -25,8 +25,8 @@ export function VectrLogo({ className = 'h-8 w-auto' }: { className?: string }) 
         <path d="M9 28L13.5 36H10.5L7.5 30.5L9 28Z" fill="#00E5FF" />
         <path d="M39 28L34.5 36H37.5L40.5 30.5L39 28Z" fill="#00E5FF" />
       </svg>
-      <span className="font-display text-lg font-extrabold tracking-tight text-[#F3F5F8]">
-        VECTR<span className="text-[#C8FF00] ms-1">//213</span>
+      <span className="font-display text-[13px] sm:text-lg font-extrabold tracking-tight text-[#F3F5F8]">
+        VECTR<span className="text-[#C8FF00] ms-0.5 sm:ms-1">//213</span>
       </span>
     </span>
   );

@@ -54,8 +54,8 @@ export function CartDrawer() {
   return (
     <Dialog.Root open={isCartOpen} onOpenChange={setIsCartOpen}>
       <Dialog.Portal>
-        <Dialog.Overlay className="fixed inset-0 z-50 bg-black/75 backdrop-blur-xs" />
-        <Dialog.Content className="fixed inset-y-0 end-0 z-50 flex w-full max-w-md flex-col border-s border-white/[0.14] fluted-glass shadow-2xl">
+        <Dialog.Overlay className="fixed inset-0 z-[60] bg-black/80 backdrop-blur-xs" />
+        <Dialog.Content className="fixed inset-y-0 end-0 z-[65] flex w-full max-w-[100vw] sm:max-w-md flex-col border-s border-white/[0.14] fluted-glass shadow-2xl">
           {/* Drawer Header */}
           <div className="flex items-center justify-between gap-3 border-b border-white/[0.1] px-5 py-4">
             <div className="flex items-center gap-3">
